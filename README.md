@@ -37,7 +37,6 @@ GitHub Pages will serve the site at `https://tomdebeauchamp.com` and redirect `w
 
 ### 1. Verify the domain on GitHub
 
-1. Confirm that **Publish GitHub Pages** succeeded. Sign in to GitHub as `slavontrotter`, open [account Pages settings](https://github.com/settings/pages) and choose **Add a domain**. Enter `tomdebeauchamp.com`.
 2. In Porkbun, open **Domain Management** and click **DNS** under `tomdebeauchamp.com`. Check that the domain uses [Porkbun’s nameservers](https://kb.porkbun.com/article/63-how-to-change-dns-records).
 3. Choose **Add Record** and select **TXT**. Enter `_github-pages-challenge-slavontrotter` in **Host** and paste the verification value GitHub provides into **Answer/Value**. Click **Add**.
 4. Return to GitHub and click **Verify**. Keep the TXT record in Porkbun so the domain stays verified. [GitHub domain verification guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/verifying-your-custom-domain-for-github-pages)
