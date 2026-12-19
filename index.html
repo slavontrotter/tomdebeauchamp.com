@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b090e">
+  <title>The Ghost of a Flea · William Blake cut-ups</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23dba644' d='M16 1l4 11h12l-10 7 4 12-10-7-10 7 4-12-10-7h12z'/%3E%3C/svg%3E">
+  <meta name="description" content="A portrait made of interlocking cut-ups from William Blake’s writing. Zoom to read the pieces or shuffle to cut a new page.">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/blake.js"></script>
+  <script defer src="assets/palette.js"></script>
+  <script defer src="cut.js"></script>
+  <script defer src="view.js"></script>
+</head>
+<body>
+  <main id="viewport" tabindex="0" aria-label="The Ghost of a Flea. Scroll or drag to explore. At reading size, double-click a piece or press Enter for its source. Press 0 for the whole portrait.">
+    <div id="page">
+      <canvas id="overview" role="img" aria-label="Blake’s golden figure strides across a dark stage, holding a bowl. The entire portrait is made of his writing."></canvas>
+      <canvas id="print" aria-hidden="true" hidden></canvas>
+      <div id="text" hidden></div>
+    </div>
+    <noscript>This portrait uses JavaScript to cut William Blake’s writing into pieces.</noscript>
+  </main>
+  <div class="controls" role="group" aria-label="Portrait controls">
+    <button id="fit" aria-label="Fit whole portrait" title="Fit whole portrait (0)">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg>
+    </button>
+    <span class="divider"></span>
+    <button id="out" aria-label="Zoom out" title="Zoom out (−)">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/></svg>
+    </button>
+    <input id="zoom" type="range" min="0" max="100" step=".1" value="0" aria-label="Zoom">
+    <button id="in" aria-label="Zoom in" title="Zoom in (+)">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14"/></svg>
+    </button>
+    <span class="divider"></span>
+    <button id="shuffle" aria-label="Shuffle" title="Shuffle (S)">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h2c6 0 7 12 13 12h3m-3-3 3 3-3 3M3 18h2q3 0 5-3.5M14 9.5Q16 6 18 6h3m-3-3 3 3-3 3"/></svg>
+    </button>
+  </div>
+  <div id="source" popover role="dialog" aria-labelledby="source-title" aria-describedby="source-author source-section">
+    <button popovertarget="source" popovertargetaction="hide" aria-label="Close source" autofocus>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+    </button>
+    <div id="source-author">William Blake</div>
+    <h2 id="source-title"></h2>
+    <div id="source-section"></div>
+  </div>
+  <div id="status" role="status"></div>
+</body>
+</html>
